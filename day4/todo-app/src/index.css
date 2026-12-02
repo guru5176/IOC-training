@@ -1,0 +1,16 @@
+:root {
+  font-family: 'Times New Roman', Times, serif;
+  color: #000;
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-width: 320px;
+  margin: 8px;
+}
+
+#root {
+  width: 100%;
+}
